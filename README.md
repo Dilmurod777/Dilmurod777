@@ -44,7 +44,9 @@ vLLM · llama.cpp · Ollama
 - **Integrated MS/PhD · Inha University, Incheon** · `2021 — now`
 - **BSc · Inha University in Tashkent** · `2016 — 2020` · with honors
 
-## Publication
+## Publications
+
+**Valiev, D.**; Kim, Y.S.; Jo, G.-S. **Context-Aware Interaction with 3D Digital Models Through Natural Language Speech Understanding.** *Applied Sciences* 2026, 16(23), 11929. [doi:10.3390/app162311929](https://doi.org/10.3390/app162311929)
 
 Siyaev, A.; **Valiev, D.**; Jo, G.-S. **Interaction with Industrial Digital Twin Using Neuro-Symbolic Reasoning.** *Sensors* 2023, 23(3), 1729. [doi:10.3390/s23031729](https://doi.org/10.3390/s23031729)
 
